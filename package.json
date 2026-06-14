@@ -3,13 +3,20 @@
   "version": "1.0.0",
   "description": "Automated cold-outreach pipeline: one domain in, personalized emails out.",
   "type": "module",
-  "bin": { "outreach": "./src/index.js" },
+  "bin": {
+    "outreach": "./src/index.js"
+  },
   "scripts": {
     "start": "node src/index.js",
     "mock": "node src/index.js --mock --dry-run"
   },
-  "engines": { "node": ">=18" },
+  "engines": {
+    "node": ">=18"
+  },
   "dependencies": {
-    "dotenv": "^16.4.5"
+    "@cfworker/json-schema": "^4.1.1",
+    "@modelcontextprotocol/server": "^2.0.0-alpha.2",
+    "dotenv": "^16.4.5",
+    "zod": "^4.4.3"
   }
 }
